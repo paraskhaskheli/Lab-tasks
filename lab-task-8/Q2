@@ -1,0 +1,13 @@
+def student_info(name, age, department, semester):
+    print("Student Name:", name)
+    print("Age:", age)
+    print("Department:", department)
+    print("Semester:", semester)
+
+
+student_info(
+    name="Paras",
+    age=20,
+    department="Artificial Intelligence",
+    semester=1
+)
